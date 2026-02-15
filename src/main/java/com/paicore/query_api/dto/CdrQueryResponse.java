@@ -14,13 +14,12 @@ import java.time.LocalDateTime;
 @NoArgsConstructor
 @AllArgsConstructor
 public class CdrQueryResponse {
-//    @JsonProperty("RECORD_DATE")
-//    @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
+    @JsonProperty("RECORD_DATE")
     private LocalDateTime recordDate;
 
-//    @JsonProperty("MSISDN")
+    @JsonProperty("MSISDN")
     private String msisdn;
 
-//    @JsonProperty("IMSI")
+    @JsonProperty("IMSI")
     private String imsi;
 }
